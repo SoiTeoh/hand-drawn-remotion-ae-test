@@ -1,0 +1,110 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-short",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 2.5,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "Fast thought, slow reaction",
+      "subtitle": "Short path sanity check",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "position": "top_left",
+          "delay": 0.8,
+          "duration": 0.7,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 4,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "A quick pause can expose a " },
+          { "id": "habit", "text": "habit", "style": "highlight" },
+          { "text": " before it becomes a " },
+          { "id": "story", "text": "story", "style": "highlight" },
+          { "text": "." }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_story",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "story",
+          "delay": 1.6,
+          "duration": 0.7,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_habit",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "habit",
+          "delay": 2.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.2
+        }
+      ]
+    },
+    {
+      "id": "scene_03_ending",
+      "duration": 2.5,
+      "layout": "ending",
+      "background": "paper",
+      "title": "One clear line",
+      "subtitle": "Short ending coverage",
+      "ctaSegments": [
+        { "text": "Keep watching for more " },
+        { "id": "tiny_shift", "text": "tiny shifts", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "tiny_shift",
+          "delay": 0.9,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        }
+      ]
+    }
+  ]
+}

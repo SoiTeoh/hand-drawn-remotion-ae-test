@@ -1,0 +1,31 @@
+{
+  "name": "hand-drawn-remotion-ae-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "studio": "npm run prepare:assets && node_modules\\.bin\\remotion.cmd studio src/index.ts",
+    "render:handdrawn": "npm run prepare:assets && node_modules\\.bin\\remotion.cmd render src/index.ts HanddrawnBookVideo renders/handdrawn-mvp.mp4",
+    "render:hook-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/hook-locked-test.mp4 --frames=0-149",
+    "render:quote01-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/quote01-locked-test.mp4 --frames=150-599",
+    "render:quote02-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/quote02-locked-test.mp4 --frames=1140-1589",
+    "render:commentary01-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/commentary01-locked-test.mp4 --frames=600-1139",
+    "render:commentary02-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/commentary02-locked-test.mp4 --frames=1590-2129",
+    "render:summary-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/summary-locked-test.mp4 --frames=2130-2429",
+    "render:ending-test": "node scripts/render-single-input.mjs input-handdrawn-mvp-v1.2.json renders/tests/ending-locked-test.mp4 --frames=2430-2579",
+    "render:locked-test": "node scripts/render-single-input.mjs test-inputs/input-cn-locked-86s.json renders/tests/input-cn-locked-86s.mp4",
+    "render:test-inputs": "node scripts/render-test-inputs.mjs",
+    "render:asset-debug": "npm run prepare:assets && node_modules\\.bin\\remotion.cmd render src/index.ts AssetDebugPreview renders/debug/asset-debug.mp4 --overwrite"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.274"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.274",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4"
+  }
+}

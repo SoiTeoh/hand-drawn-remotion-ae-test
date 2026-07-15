@@ -1,0 +1,166 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-medium",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 3.5,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "Preference can feel like truth",
+      "subtitle": "Medium baseline coverage",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "position": "top_left",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 8,
+            "y": 0
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 6.5,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "We defend a " },
+          { "id": "position", "text": "position", "style": "highlight" },
+          { "text": " as if it were a " },
+          { "id": "fact", "text": "fact", "style": "highlight" },
+          { "text": "." }
+        ],
+        [
+          { "text": "But sometimes it is only a " },
+          { "id": "pattern", "text": "pattern", "style": "highlight" },
+          { "text": " repeating itself." }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_fact",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "fact",
+          "delay": 2.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.12
+        },
+        {
+          "id": "circle_pattern",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "pattern",
+          "delay": 3.4,
+          "duration": 0.9,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.28
+        },
+        {
+          "id": "bubble_note",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "Notice the loop",
+          "position": "bottom_right",
+          "delay": 4.0,
+          "duration": 0.8,
+          "offset": {
+            "x": -10,
+            "y": -10
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 5,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "Naming the pattern weakens it",
+      "note": "Pause.\nSee the reaction.\nThen decide again.",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "Key point",
+          "position": "right_center",
+          "delay": 1.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 30,
+            "y": -60
+          },
+          "scale": 0.82
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "position": "bottom_left",
+          "delay": 1.8,
+          "duration": 0.8,
+          "offset": {
+            "x": 10,
+            "y": 0
+          },
+          "scale": 1.05
+        }
+      ]
+    },
+    {
+      "id": "scene_04_ending",
+      "duration": 3,
+      "layout": "ending",
+      "background": "paper",
+      "title": "Clarity beats reflex",
+      "subtitle": "Ending with target-bound CTA",
+      "ctaSegments": [
+        { "text": "Follow for more " },
+        { "id": "clear_words", "text": "clear words", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "clear_words",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-cn-medium",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 3.5,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "回避不是冷漠",
+      "subtitle": "它常常只是过度自保",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "anchor": "title",
+          "slot": "title_top_arrow",
+          "delay": 1.0,
+          "duration": 0.8,
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 6.5,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "我们以为自己只是在保持" },
+          { "id": "distance", "text": "距离", "style": "highlight" },
+          { "text": "，其实是在回避" },
+          { "id": "hurt", "text": "受伤", "style": "highlight" },
+          { "text": "。" }
+        ],
+        [
+          { "text": "一旦看见这种" },
+          { "id": "pattern", "text": "模式", "style": "highlight" },
+          { "text": "，改变才会开始。" }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_hurt",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "hurt",
+          "delay": 2.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        },
+        {
+          "id": "circle_pattern",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "pattern",
+          "delay": 3.2,
+          "duration": 0.9,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.25
+        },
+        {
+          "id": "bubble_quote",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "先识别模式",
+          "targetId": "pattern",
+          "attach": "right",
+          "color": "black",
+          "delay": 4.1,
+          "duration": 0.8,
+          "scale": 0.92
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 5,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "看见反应，才能改写反应",
+      "note": "《回避型人格自救手册》提醒我们：\n你不是事实本身，\n你只是暂时被旧习惯牵着走。",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "记住这句",
+          "slot": "summary_title_right_burst",
+          "delay": 1.1,
+          "duration": 0.8,
+          "scale": 0.9
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "slot": "summary_bottom_scribble",
+          "delay": 1.8,
+          "duration": 0.8,
+          "scale": 1.05
+        }
+      ]
+    },
+    {
+      "id": "scene_04_ending",
+      "duration": 3,
+      "layout": "ending",
+      "background": "paper",
+      "title": "真正的改变",
+      "subtitle": "从看见习惯开始",
+      "ctaSegments": [
+        { "text": "关注我，一起把" },
+        { "id": "clear_life", "text": "生活讲清楚", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "clear_life",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        }
+      ]
+    }
+  ]
+}

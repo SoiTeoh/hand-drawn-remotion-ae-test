@@ -1,0 +1,252 @@
+{
+	"template": "handdrawn_book_video",
+	"version": "1.5.0",
+	"styleMode": "locked_production",
+	"video": {
+		"width": 1080,
+		"height": 1920,
+		"fps": 30,
+		"duration": 86,
+		"debug": false
+	},
+	"book": {
+		"name": "我身上有个不可战胜的夏天",
+		"chapter": "杰迷拉的风",
+		"series": "一句话，击中一个问题"
+	},
+	"timing": {
+		"hook": 5,
+		"quote": 15,
+		"commentary": 18,
+		"summary": 10,
+		"ending": 5
+	},
+	"content": {
+		"hook": {
+			"title": "青春和死亡，到底是什么关系？",
+			"subtitle": "青春与死亡的艰难对峙，藏着生命的秘密"
+		},
+		"quotes": [{
+				"id": "quote_01",
+				"text": "年轻人直面世界。他尚未有时间打磨关于死亡或虚无的念头—尽管他已咀嚼过其中的恐怖。这大概就是青春：与死亡的艰难对峙，是热爱阳光的动物那生理性的恐惧。",
+				"segments": [{
+						"text": "年轻人"
+					},
+					{
+						"id": "face_world",
+						"style": "highlight_underline",
+						"text": "直面世界"
+					},
+					{
+						"text": "。他尚未有时间打磨关于死亡或虚无的念头—尽管他已咀嚼过其中的恐怖。这大概就是"
+					},
+					{
+						"id": "youth",
+						"style": "highlight_circle",
+						"text": "青春"
+					},
+					{
+						"text": "：与死亡的艰难对峙，是热爱阳光的动物那"
+					},
+					{
+						"id": "physiological_fear",
+						"style": "highlight_underline",
+						"text": "生理性的恐惧"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "underline_red_01",
+						"delay": 4.2,
+						"duration": 1,
+						"id": "underline_face_world",
+						"scale": 1.25,
+						"targetId": "face_world",
+						"type": "underline"
+					},
+					{
+						"asset": "circle_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "circle_youth",
+						"scale": 1.25,
+						"targetId": "youth",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 8.5,
+						"duration": 1,
+						"id": "underline_physiological_fear",
+						"scale": 1.25,
+						"targetId": "physiological_fear",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "青春的本质：直面死亡的恐惧",
+					"text": "年轻人还没打磨死亡或虚无的念头，却已感受到恐怖。这就是青春——像热爱阳光的动物般本能害怕死亡。",
+					"keyPoint": "青春是本能的死亡恐惧"
+				},
+				"keyPoint": "青春是直面死亡恐惧的生理性体验"
+			},
+			{
+				"id": "quote_02",
+				"text": "当值得称为人者走到生命尽头，必将重历这种对峙，否认他们曾有过的那些念头，重获那种天真与真实…他们重拾青春，却是通过拥抱死亡。",
+				"segments": [{
+						"text": "当值得称为人者走到生命尽头，必将"
+					},
+					{
+						"id": "reconfront",
+						"style": "highlight_underline",
+						"text": "重历这种对峙"
+					},
+					{
+						"text": "，否认他们曾有过的那些念头，重获那种"
+					},
+					{
+						"id": "innocence_truth",
+						"style": "highlight_circle",
+						"text": "天真与真实"
+					},
+					{
+						"text": "…他们重拾青春，却是通过"
+					},
+					{
+						"id": "embrace_death",
+						"style": "highlight_underline",
+						"text": "拥抱死亡"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "underline_red_01",
+						"delay": 4,
+						"duration": 1,
+						"id": "underline_reconfront",
+						"scale": 1.25,
+						"targetId": "reconfront",
+						"type": "underline"
+					},
+					{
+						"asset": "circle_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "circle_innocence_truth",
+						"scale": 1.25,
+						"targetId": "innocence_truth",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 7.5,
+						"duration": 1,
+						"id": "underline_embrace_death",
+						"scale": 1.25,
+						"targetId": "embrace_death",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "生命终点：如何重拾青春？",
+					"text": "走到生命尽头的人，会重历青春的死亡对峙，放下念头找回天真。他们通过拥抱死亡，重拾了青春。",
+					"keyPoint": "拥抱死亡，重拾青春"
+				},
+				"keyPoint": "拥抱死亡，才能重拾青春的天真"
+			}
+		],
+		"summary": {
+			"title": "青春与死亡的双向联结",
+			"points": [
+				"青春是未经修饰直面死亡恐惧的体验",
+				"生命终点时人会重历青春的死亡对峙",
+				"拥抱死亡才能在终点重拾青春的天真"
+			],
+			"note": "青春与死亡的关系，藏着生命本真的答案"
+		},
+		"ending": {
+			"label": "读到这里",
+			"title": "一句话，击中一个问题",
+			"bodyShort": "青春时害怕死亡，终点时拥抱死亡重拾青春。生命的奇妙在这两端呼应。",
+			"cta": "收藏这本书，探索生命的更多可能"
+		}
+	},
+	"narration": {
+		"enabled": true,
+		"mode": "full_track",
+		"voice": "coze_tts",
+		"speakingRate": "medium",
+		"fullTrack": {
+			"id": "nar_full",
+			"start": 0,
+			"text": "青春和死亡，到底是什么关系？这藏着生命最本真的秘密。年轻的时候，我们直面世界，还没来得及把死亡或虚无的念头打磨得圆滑，却早已经咀嚼过那种深入骨髓的恐怖。这大概就是青春吧，像天生热爱阳光的动物，本能地惧怕着死亡。而当一个人走到生命的尽头，却会重新经历这种对峙。放下那些被岁月打磨过的复杂念头，找回最初的天真与真实。原来，他们是通过拥抱死亡，重拾了青春。青春与死亡从来不是对立的两端，而是双向联结的。青春是未经修饰的，直面死亡恐惧的本能体验；走到生命终点时，人会重历这份对峙；唯有拥抱死亡，才能找回青春时的那份纯粹。年轻时害怕死亡，终点时拥抱死亡重拾青春。生命的奇妙，就在这两端遥遥呼应。收藏这本书，一起探索生命更多的可能。",
+			"audioUrl": "https://lf26-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7468512265151561755_0a21f8a6-8b96-4cf1-88b9-5977d8574329.mp3?lk3s=da27ec82&x-expires=1784292106&x-signature=cxIWI3sQ3pf%2FQetA6B0%2BJ7vQ9%2BM%3D",
+			"audioDuration": 79.32
+		},
+		"sceneCues": [{
+				"sceneId": "hook",
+				"start": 0,
+				"duration": 5
+			},
+			{
+				"sceneId": "quote_01",
+				"start": 5,
+				"duration": 15
+			},
+			{
+				"sceneId": "commentary_01",
+				"start": 20,
+				"duration": 18
+			},
+			{
+				"sceneId": "quote_02",
+				"start": 38,
+				"duration": 15
+			},
+			{
+				"sceneId": "commentary_02",
+				"start": 53,
+				"duration": 18
+			},
+			{
+				"sceneId": "summary",
+				"start": 71,
+				"duration": 10
+			},
+			{
+				"sceneId": "ending",
+				"start": 81,
+				"duration": 5
+			}
+		]
+	},
+	"renderRules": {
+		"sceneOrder": [
+			"hook",
+			"quote_01",
+			"commentary_01",
+			"quote_02",
+			"commentary_02",
+			"summary",
+			"ending"
+		],
+		"lockedDurations": {
+			"hook": 5,
+			"quote_01": 15,
+			"commentary_01": 18,
+			"quote_02": 15,
+			"commentary_02": 18,
+			"summary": 10,
+			"ending": 5
+		},
+		"totalDuration": 86,
+		"quoteMaxLines": 6,
+		"commentaryMaxLines": 7,
+		"autoSplitLongText": true,
+		"overflowBehavior": "shrink_then_warn"
+	}
+}

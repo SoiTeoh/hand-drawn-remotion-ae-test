@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-07T07:05:00.000Z",
+  "sourceRoot": "/assets/raw-svg",
+  "outputRoot": "/assets/handdrawn",
+  "items": [
+    {
+      "type": "arrow",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/arrows/arrow_chalk_01.svg",
+      "sourceCategory": "arrow",
+      "recommendedUse": "Directional callout for title and quote emphasis",
+      "hasAttributionText": false,
+      "drawOnReady": true,
+      "geometry": {
+        "defaultSize": { "width": 300, "height": 220 },
+        "visualCenter": { "x": 0.46, "y": 0.58 },
+        "hotspot": {
+          "tip": { "x": 0.75, "y": 0.28 }
+        },
+        "role": "pointer"
+      }
+    },
+    {
+      "type": "arrow",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/arrows/arrow_chalk_02.svg",
+      "sourceCategory": "arrow",
+      "recommendedUse": "Secondary directional callout for corner annotations",
+      "hasAttributionText": false,
+      "drawOnReady": true,
+      "geometry": {
+        "defaultSize": { "width": 280, "height": 210 },
+        "visualCenter": { "x": 0.5, "y": 0.5 },
+        "hotspot": {
+          "tip": { "x": 0.72, "y": 0.24 }
+        },
+        "role": "pointer"
+      }
+    },
+    {
+      "type": "bubble",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/bubbles/bubble_chalk_01.svg",
+      "sourceCategory": "bubbles",
+      "recommendedUse": "Short handwritten note bubble on paper scenes",
+      "hasAttributionText": false,
+      "drawOnReady": false,
+      "geometry": {
+        "defaultSize": { "width": 360, "height": 260 },
+        "visualCenter": { "x": 0.48, "y": 0.42 },
+        "hotspot": {
+          "tail": { "x": 0.33, "y": 0.77 }
+        },
+        "contentBox": { "x": 0.18, "y": 0.16, "width": 0.62, "height": 0.42 },
+        "role": "note"
+      }
+    },
+    {
+      "type": "bubble",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/bubbles/bubble_chalk_02.svg",
+      "sourceCategory": "bubbles",
+      "recommendedUse": "Compact side-note bubble for supporting commentary",
+      "hasAttributionText": false,
+      "drawOnReady": false,
+      "geometry": {
+        "defaultSize": { "width": 340, "height": 250 },
+        "visualCenter": { "x": 0.5, "y": 0.44 },
+        "hotspot": {
+          "tail": { "x": 0.5, "y": 0.82 }
+        },
+        "contentBox": { "x": 0.2, "y": 0.17, "width": 0.6, "height": 0.4 },
+        "role": "note"
+      }
+    },
+    {
+      "type": "bubble",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/bubbles/bubble_chalk_03.svg",
+      "sourceCategory": "bubbles",
+      "recommendedUse": "Rounded note bubble for quote reactions",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "burst",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/stickers/bursts/burst_chalk_01.svg",
+      "sourceCategory": "bursts",
+      "recommendedUse": "Key takeaway burst around short highlight text",
+      "hasAttributionText": false,
+      "drawOnReady": true,
+      "geometry": {
+        "defaultSize": { "width": 320, "height": 240 },
+        "visualCenter": { "x": 0.5, "y": 0.52 },
+        "contentBox": { "x": 0.22, "y": 0.27, "width": 0.56, "height": 0.36 },
+        "role": "emphasis"
+      }
+    },
+    {
+      "type": "burst",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/stickers/bursts/burst_chalk_02.svg",
+      "sourceCategory": "bursts",
+      "recommendedUse": "Energetic burst for summary or CTA emphasis",
+      "hasAttributionText": false,
+      "drawOnReady": true,
+      "geometry": {
+        "defaultSize": { "width": 340, "height": 260 },
+        "visualCenter": { "x": 0.5, "y": 0.52 },
+        "contentBox": { "x": 0.24, "y": 0.28, "width": 0.52, "height": 0.34 },
+        "role": "emphasis"
+      }
+    },
+    {
+      "type": "mark",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/marks/mark_red_01.svg",
+      "sourceCategory": "marks",
+      "recommendedUse": "Positive check mark for validating a point",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "mark",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/marks/mark_red_02.svg",
+      "sourceCategory": "marks",
+      "recommendedUse": "Bold approval mark for concise emphasis",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "mark",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/marks/mark_red_03.svg",
+      "sourceCategory": "marks",
+      "recommendedUse": "Reject or contrast marker in comparison scenes",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "mark",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/marks/mark_red_04.svg",
+      "sourceCategory": "marks",
+      "recommendedUse": "Loose X mark for red-pen critique moments",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "mark",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/stickers/marks/mark_red_05.svg",
+      "sourceCategory": "marks",
+      "recommendedUse": "Compact X mark for small callout overlays",
+      "hasAttributionText": false,
+      "drawOnReady": false
+    },
+    {
+      "type": "scribble",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/scribbles/scribble_chalk_01.svg",
+      "sourceCategory": "scribbles",
+      "recommendedUse": "Loose decorative flourish behind handwritten notes",
+      "hasAttributionText": false,
+      "drawOnReady": false,
+      "geometry": {
+        "defaultSize": { "width": 360, "height": 220 },
+        "visualCenter": { "x": 0.52, "y": 0.5 },
+        "defaultOpacity": 0.22,
+        "role": "background_decor"
+      }
+    },
+    {
+      "type": "scribble",
+      "mode": "sticker",
+      "path": "/assets/handdrawn/scribbles/scribble_chalk_02.svg",
+      "sourceCategory": "scribbles",
+      "recommendedUse": "Longer scribble divider or background accent",
+      "hasAttributionText": false,
+      "drawOnReady": false,
+      "geometry": {
+        "defaultSize": { "width": 380, "height": 180 },
+        "visualCenter": { "x": 0.5, "y": 0.52 },
+        "defaultOpacity": 0.18,
+        "role": "background_decor"
+      }
+    },
+    {
+      "type": "circle",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/circles/circle_red_01.svg",
+      "sourceCategory": "circles",
+      "recommendedUse": "Target-bound red circle for highlighted words",
+      "hasAttributionText": false,
+      "drawOnReady": true
+    },
+    {
+      "type": "underline",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/underlines/underline_red_01.svg",
+      "sourceCategory": "underlines",
+      "recommendedUse": "Target-bound underline for quote and CTA emphasis",
+      "hasAttributionText": false,
+      "drawOnReady": true
+    },
+    {
+      "type": "underline",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/underlines/underline_red_02.svg",
+      "sourceCategory": "underlines",
+      "recommendedUse": "Alternative underline stroke for handwritten emphasis",
+      "hasAttributionText": false,
+      "drawOnReady": true
+    },
+    {
+      "type": "bracket",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/brackets/bracket_chalk_01.svg",
+      "sourceCategory": "bracket",
+      "recommendedUse": "Side bracket for grouping short handwritten notes",
+      "hasAttributionText": false,
+      "drawOnReady": true
+    },
+    {
+      "type": "bracket",
+      "mode": "stroke",
+      "path": "/assets/handdrawn/strokes/brackets/bracket_chalk_02.svg",
+      "sourceCategory": "bracket",
+      "recommendedUse": "Curly bracket accent for summary side comments",
+      "hasAttributionText": false,
+      "drawOnReady": true
+    }
+  ]
+}

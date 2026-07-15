@@ -1,0 +1,192 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 4,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "人很难认清自己",
+      "subtitle": "但反应会暴露我们",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "position": "top_left",
+          "delay": 1.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 8,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "我们可能认为这些" },
+          { "id": "preference", "text": "偏好", "style": "highlight" },
+          { "text": "是" },
+          { "id": "fact", "text": "事实", "style": "highlight" },
+          { "text": "，" }
+        ],
+        [
+          { "text": "但它们其实只是" },
+          { "id": "habit", "text": "习惯", "style": "highlight" },
+          { "text": "而已。" }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_fact",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "fact",
+          "delay": 3.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.15
+        },
+        {
+          "id": "circle_habit",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "habit",
+          "delay": 4.2,
+          "duration": 1.0,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.35
+        },
+        {
+          "id": "note_01",
+          "type": "note",
+          "text": "重点：不是事实，是习惯",
+          "position": "bottom_right",
+          "delay": 5.2,
+          "duration": 1.0,
+          "offset": {
+            "x": -40,
+            "y": -60
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 6,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "其实，它只是习惯。",
+      "note": "看见反应，才有机会改变反应。",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "记住这句",
+          "position": "right_center",
+          "delay": 1.4,
+          "duration": 0.8,
+          "offset": {
+            "x": 40,
+            "y": -80
+          },
+          "scale": 0.85
+        },
+        {
+          "id": "bubble_01",
+          "type": "bubble",
+          "asset": "bubble_chalk_02",
+          "text": "鍏堢湅瑙佸弽搴?",
+          "position": "top_right_safe",
+          "delay": 2.1,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 120
+          },
+          "scale": 0.95
+        },
+        {
+          "id": "mark_01",
+          "type": "mark",
+          "asset": "mark_red_01",
+          "position": "bottom_right",
+          "delay": 2.6,
+          "duration": 0.6,
+          "offset": {
+            "x": -50,
+            "y": 40
+          },
+          "scale": 0.95
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "position": "bottom_left",
+          "delay": 1.8,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "scale": 1.1
+        }
+      ]
+    },
+    {
+      "id": "scene_04_ending",
+      "duration": 3,
+      "layout": "ending",
+      "background": "paper",
+      "title": "一句话，击中一个问题",
+      "subtitle": "《回避型人格自救手册》读书笔记",
+      "ctaSegments": [
+        { "text": "关注我，一起把" },
+        { "id": "clear_life", "text": "生活讲清楚", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "color": "red_pen",
+          "targetId": "clear_life",
+          "delay": 1.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        }
+      ]
+    }
+  ]
+}

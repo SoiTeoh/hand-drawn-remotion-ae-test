@@ -1,0 +1,199 @@
+{
+	"template": "handdrawn_book_video",
+	"version": "1.3.0",
+	"styleMode": "locked_production",
+	"video": {
+		"width": 1080,
+		"height": 1920,
+		"fps": 30,
+		"duration": 86,
+		"debug": false
+	},
+	"book": {
+		"name": "我身上有个不可战胜的夏天",
+		"chapter": "杰迷拉的风",
+		"series": "一句话，击中一个问题"
+	},
+	"timing": {
+		"hook": 5,
+		"quote": 15,
+		"commentary": 18,
+		"summary": 10,
+		"ending": 5
+	},
+	"content": {
+		"hook": {
+			"title": "你的青春里，有几个真正属于自己的念头？",
+			"subtitle": "青春与死亡的对峙里，藏着思想成形的秘密"
+		},
+		"quotes": [{
+				"id": "quote_01",
+				"text": "我们活着，带着几个熟悉的念头。两三个而已。在偶遇的世界与人海中，我们打磨它们、改造它们。十年方能形成一个真正属于自己的、可以言说的思想。",
+				"segments": [{
+						"text": "我们活着，带着几个"
+					},
+					{
+						"id": "familiar_thoughts",
+						"style": "highlight_circle",
+						"text": "熟悉的念头"
+					},
+					{
+						"text": "。两三个而已。在偶遇的世界与人海中，我们"
+					},
+					{
+						"id": "polish_remake",
+						"style": "highlight_underline",
+						"text": "打磨它们、改造它们"
+					},
+					{
+						"text": "。十年方能形成一个真正属于自己的、"
+					},
+					{
+						"id": "expressible_thought",
+						"style": "highlight_underline",
+						"text": "可以言说的思想"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "circle_red_01",
+						"delay": 4.2,
+						"duration": 1,
+						"id": "circle_familiar_thoughts",
+						"scale": 1.25,
+						"targetId": "familiar_thoughts",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "underline_polish_remake",
+						"targetId": "polish_remake",
+						"type": "underline"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 8.5,
+						"duration": 1,
+						"id": "underline_expressible_thought",
+						"targetId": "expressible_thought",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "思想需要漫长岁月的打磨",
+					"text": "我们活着时带的几个念头，要在十年甚至更久的时间里，在遇到的人和事中反复打磨、修改，才能变成真正属于自己的、能说清楚的想法。",
+					"keyPoint": "思想是时间打磨的产物"
+				},
+				"keyPoint": "十年方能形成一个真正属于自己的、可以言说的思想"
+			},
+			{
+				"id": "quote_02",
+				"text": "我确信：当值得称为人者走到生命尽头，必将重历这种对峙，否认他们曾有过的那些念头，重获那种天真与真实。他们重拾青春，却是通过拥抱死亡。",
+				"segments": [{
+						"text": "我确信：当"
+					},
+					{
+						"id": "worthy_person",
+						"style": "highlight_circle",
+						"text": "值得称为人者"
+					},
+					{
+						"text": "走到生命尽头，必将重历这种对峙，否认他们曾有过的那些念头，重获那种"
+					},
+					{
+						"id": "innocence_truth",
+						"style": "highlight_underline",
+						"text": "天真与真实"
+					},
+					{
+						"text": "。他们重拾青春，却是通过"
+					},
+					{
+						"id": "embrace_death",
+						"style": "highlight_underline",
+						"text": "拥抱死亡"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "circle_red_01",
+						"delay": 4,
+						"duration": 1,
+						"id": "circle_worthy_person",
+						"scale": 1.25,
+						"targetId": "worthy_person",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "underline_innocence_truth",
+						"targetId": "innocence_truth",
+						"type": "underline"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 7.5,
+						"duration": 1,
+						"id": "underline_embrace_death",
+						"targetId": "embrace_death",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "死亡让我们重拾青春与本真",
+					"text": "当一个值得被称为“人”的人走到生命尽头，会重新面对青春与死亡的对峙，放下过去的念头，找回最初的天真和真实，通过拥抱死亡来重拾青春。",
+					"keyPoint": "死亡是本真的回归之路"
+				},
+				"keyPoint": "他们重拾青春，却是通过拥抱死亡"
+			}
+		],
+		"summary": {
+			"title": "青春、死亡与思想的真相",
+			"points": [
+				"思想的成形需要漫长时间的打磨和生活的历练",
+				"直面死亡时，人会放下执念回归最初的天真真实",
+				"青春与死亡的对峙中藏着文明进步的本质思考"
+			],
+			"note": "这些思考让我们更懂生命的重量与存在的意义"
+		},
+		"ending": {
+			"label": "读到这里",
+			"title": "一句话，击中一个问题",
+			"bodyShort": "青春里的念头需时间沉淀，死亡前的回归让我们看清本真。这本书，用文字触碰生命的核心。",
+			"cta": "收藏起来，慢慢品味书中的生命思考"
+		}
+	},
+	"renderRules": {
+		"sceneOrder": [
+			"hook",
+			"quote_01",
+			"commentary_01",
+			"quote_02",
+			"commentary_02",
+			"summary",
+			"ending"
+		],
+		"lockedDurations": {
+			"hook": 5,
+			"quote_01": 15,
+			"commentary_01": 18,
+			"quote_02": 15,
+			"commentary_02": 18,
+			"summary": 10,
+			"ending": 5
+		},
+		"totalDuration": 86,
+		"quoteMaxLines": 6,
+		"commentaryMaxLines": 7,
+		"autoSplitLongText": true,
+		"overflowBehavior": "shrink_then_warn"
+	}
+}

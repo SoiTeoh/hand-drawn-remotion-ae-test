@@ -1,0 +1,123 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-no-ending",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 3,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "No ending scene here",
+      "subtitle": "Sequence should still resolve",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "position": "top_left",
+          "delay": 0.9,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 6,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "Without a planned ending, the " },
+          { "id": "quote_core", "text": "quote core", "style": "highlight" },
+          { "text": " still needs stable binding." }
+        ],
+        [
+          { "text": "The annotation should stay attached to the " },
+          { "id": "target_word", "text": "target word", "style": "highlight" },
+          { "text": "." }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_core",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "quote_core",
+          "delay": 2.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_target",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "target_word",
+          "delay": 3.2,
+          "duration": 0.9,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.24
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 4.5,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "End on summary only",
+      "note": "This file intentionally omits the ending layout.\nThe render path should remain stable.",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "Still valid",
+          "position": "right_center",
+          "delay": 1.1,
+          "duration": 0.8,
+          "offset": {
+            "x": 30,
+            "y": -54
+          },
+          "scale": 0.84
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "position": "bottom_left",
+          "delay": 1.6,
+          "duration": 0.8,
+          "offset": {
+            "x": 14,
+            "y": 0
+          },
+          "scale": 1.02
+        }
+      ]
+    }
+  ]
+}

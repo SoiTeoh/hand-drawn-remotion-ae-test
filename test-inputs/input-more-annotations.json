@@ -1,0 +1,236 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-more-annotations",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 4,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "Dense annotation stress test",
+      "subtitle": "More assets in one pass",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "position": "top_left",
+          "delay": 0.9,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1
+        },
+        {
+          "id": "bubble_hook",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "Start here",
+          "position": "top_right_safe",
+          "delay": 1.5,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 40
+          },
+          "scale": 0.92
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 8,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "When the " },
+          { "id": "label", "text": "label", "style": "highlight" },
+          { "text": " hardens, the " },
+          { "id": "reaction", "text": "reaction", "style": "highlight" },
+          { "text": " follows." }
+        ],
+        [
+          { "text": "When the " },
+          { "id": "pause", "text": "pause", "style": "highlight" },
+          { "text": " appears, a new " },
+          { "id": "option", "text": "option", "style": "highlight" },
+          { "text": " appears too." }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_label",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "label",
+          "delay": 1.8,
+          "duration": 0.7,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_reaction",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "reaction",
+          "delay": 2.6,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.22
+        },
+        {
+          "id": "underline_pause",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "pause",
+          "delay": 3.4,
+          "duration": 0.7,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_option",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "option",
+          "delay": 4.2,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.24
+        },
+        {
+          "id": "bubble_quote",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "Layer check",
+          "position": "bottom_right",
+          "delay": 5.0,
+          "duration": 0.8,
+          "offset": {
+            "x": -20,
+            "y": -20
+          },
+          "scale": 0.96
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 6,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "Asset density should stay readable",
+      "note": "Burst, bubble, scribble, circle, underline.\nThis file stresses overlap and timing order.",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "Main idea",
+          "position": "right_center",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 30,
+            "y": -70
+          },
+          "scale": 0.82
+        },
+        {
+          "id": "bubble_01",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "Side note",
+          "position": "top_right_safe",
+          "delay": 1.6,
+          "duration": 0.8,
+          "offset": {
+            "x": -10,
+            "y": 120
+          },
+          "scale": 0.9
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "position": "bottom_left",
+          "delay": 2.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "scale": 1.08
+        }
+      ]
+    },
+    {
+      "id": "scene_04_ending",
+      "duration": 3.5,
+      "layout": "ending",
+      "background": "paper",
+      "title": "More layers, same binding",
+      "subtitle": "Ending still uses bound CTA",
+      "ctaSegments": [
+        { "text": "Keep the " },
+        { "id": "anchor", "text": "anchor", "style": "highlight" },
+        { "text": ", skip the panic." }
+      ],
+      "annotations": [
+        {
+          "id": "underline_anchor",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "anchor",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_anchor",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "anchor",
+          "delay": 1.5,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": -2
+          },
+          "scale": 1.22
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.3.0",
+  "styleMode": "locked_production",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 86,
+    "debug": false
+  },
+  "book": {
+    "name": "《佛陀传》",
+    "chapter": "空的碗里，满是空气",
+    "series": "一句话，击中一个问题"
+  },
+  "timing": {
+    "hook": 5,
+    "quote": 15,
+    "commentary": 18,
+    "summary": 10,
+    "ending": 5
+  },
+  "content": {
+    "hook": {
+      "title": "一个空碗，真的什么都没有吗？",
+      "subtitle": "佛陀说：看深一点，空里有万物。"
+    },
+    "quotes": [
+      {
+        "id": "quote_01",
+        "text": "虽然我们曾说碗是空的，但看深一层，我们可以看到碗里实有水的存在。碗的存在，是有赖水的存在。",
+        "segments": [
+          {
+            "text": "虽然我们曾说碗是"
+          },
+          {
+            "id": "empty_bowl",
+            "text": "空的",
+            "style": "highlight_circle"
+          },
+          {
+            "text": "，但"
+          },
+          {
+            "id": "look_deeper",
+            "text": "看深一层",
+            "style": "highlight_underline"
+          },
+          {
+            "text": "，我们可以看到碗里实有"
+          },
+          {
+            "id": "water_exists",
+            "text": "水的存在",
+            "style": "highlight"
+          },
+          {
+            "text": "。碗的存在，是"
+          },
+          {
+            "id": "depend_on_water",
+            "text": "有赖水的存在",
+            "style": "highlight_underline"
+          },
+          {
+            "text": "。"
+          }
+        ],
+        "annotations": [
+          {
+            "id": "circle_empty_bowl",
+            "type": "circle",
+            "targetId": "empty_bowl",
+            "asset": "circle_red_01",
+            "delay": 4.2,
+            "duration": 1,
+            "scale": 1.25
+          },
+          {
+            "id": "underline_look_deeper",
+            "type": "underline",
+            "targetId": "look_deeper",
+            "asset": "underline_red_01",
+            "delay": 5.8,
+            "duration": 0.8,
+            "scale": 1.1
+          },
+          {
+            "id": "underline_depend_water",
+            "type": "underline",
+            "targetId": "depend_on_water",
+            "asset": "underline_red_02",
+            "delay": 8.5,
+            "duration": 0.8,
+            "scale": 1.05
+          }
+        ],
+        "commentary": {
+          "title": "不是没有，而是不独立存在",
+          "text": "这里的“空”，不是说碗什么都没有，而是说碗不能只靠自己存在。看见一个碗，其实也看见了水、土、火、陶匠和许多条件。",
+          "keyPoint": "空 ≠ 没有"
+        },
+        "keyPoint": "本段重点：空，不是没有。"
+      },
+      {
+        "id": "quote_02",
+        "text": "观照缘生之法，我们便知道碗是不能独立存在的，它只可以与其他一切法互依而存。",
+        "segments": [
+          {
+            "text": "观照"
+          },
+          {
+            "id": "dependent_arising",
+            "text": "缘生之法",
+            "style": "highlight_underline"
+          },
+          {
+            "text": "，我们便知道碗是"
+          },
+          {
+            "id": "not_independent",
+            "text": "不能独立存在",
+            "style": "highlight_circle"
+          },
+          {
+            "text": "的，它只可以与其他一切法"
+          },
+          {
+            "id": "mutual_dependence",
+            "text": "互依而存",
+            "style": "highlight_underline"
+          },
+          {
+            "text": "。"
+          }
+        ],
+        "annotations": [
+          {
+            "id": "underline_dependent_arising",
+            "type": "underline",
+            "targetId": "dependent_arising",
+            "asset": "underline_red_01",
+            "delay": 4.0,
+            "duration": 0.8,
+            "scale": 1.1
+          },
+          {
+            "id": "circle_not_independent",
+            "type": "circle",
+            "targetId": "not_independent",
+            "asset": "circle_red_01",
+            "delay": 5.8,
+            "duration": 1,
+            "scale": 1.2
+          },
+          {
+            "id": "underline_mutual_dependence",
+            "type": "underline",
+            "targetId": "mutual_dependence",
+            "asset": "underline_red_02",
+            "delay": 7.5,
+            "duration": 0.8,
+            "scale": 1.1
+          }
+        ],
+        "commentary": {
+          "title": "一件事物里，藏着无数关系",
+          "text": "佛陀不是在玩文字游戏，而是在提醒我们：任何事物都不是孤立出现的。一个碗如此，一个人、一段关系、一次情绪反应，也是这样。",
+          "keyPoint": "万物不是孤立的。"
+        },
+        "keyPoint": "本段重点：没有独立存在的东西。"
+      }
+    ],
+    "summary": {
+      "title": "所谓“空”，不是虚无。",
+      "points": [
+        "空，不是什么都没有。",
+        "一只碗，也依赖水、火、空气与许多条件。",
+        "看见互依，才真正看见存在。"
+      ],
+      "note": "它是在说：没有任何东西，可以脱离条件而单独存在。"
+    },
+    "ending": {
+      "label": "读到这里",
+      "title": "一句话，击中一个问题",
+      "bodyShort": "空，不是什么都没有，而是看见一切都在彼此成就。一个人、一段关系、一次情绪，也都不是孤立存在的。",
+      "cta": "收藏这页，下次继续读《佛陀传》"
+    }
+  },
+  "renderRules": {
+    "sceneOrder": [
+      "hook",
+      "quote_01",
+      "commentary_01",
+      "quote_02",
+      "commentary_02",
+      "summary",
+      "ending"
+    ],
+    "lockedDurations": {
+      "hook": 5,
+      "quote_01": 15,
+      "commentary_01": 18,
+      "quote_02": 15,
+      "commentary_02": 18,
+      "summary": 10,
+      "ending": 5
+    },
+    "totalDuration": 86,
+    "quoteMaxLines": 6,
+    "commentaryMaxLines": 7,
+    "autoSplitLongText": true,
+    "overflowBehavior": "shrink_then_warn"
+  }
+}

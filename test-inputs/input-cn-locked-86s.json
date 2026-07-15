@@ -1,0 +1,181 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.2.0",
+  "styleMode": "locked_production",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 86,
+    "debug": false
+  },
+  "book": {
+    "name": "《回避型人格自救手册》",
+    "chapter": "看见退缩背后的自我保护",
+    "series": "一句话，击中一个问题"
+  },
+  "timing": {
+    "hook": 5,
+    "quote": 15,
+    "commentary": 18,
+    "summary": 10,
+    "ending": 5
+  },
+  "style": {
+    "backgroundMode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true,
+    "fixedDecorations": true,
+    "autoFitText": true
+  },
+  "assets": {
+    "fixed": {
+      "hookArrow": "arrow_chalk_01",
+      "bottomScribble": "scribble_chalk_01",
+      "summaryScribble": "scribble_chalk_02",
+      "endingUnderline": "underline_red_01"
+    }
+  },
+  "content": {
+    "hook": {
+      "title": "你以为自己冷淡，可能只是太怕被拒绝",
+      "subtitle": "两段书摘，拆开回避型人格最常见的自我保护"
+    },
+    "quotes": [
+      {
+        "id": "quote_01",
+        "title": "第一段书摘",
+        "sourceLabel": "《回避型人格自救手册》",
+        "text": "回避型的人并不是没有情感，而是在关系靠近时，会本能地把自己撤回安全距离。",
+        "segments": [
+          {"text": "回避型的人并不是"},
+          {"id": "no_emotion", "text": "没有情感", "style": "highlight_circle"},
+          {"text": "，而是在关系"},
+          {"id": "getting_close", "text": "靠近时", "style": "highlight_underline"},
+          {"text": "，会本能地把自己撤回"},
+          {"id": "safe_distance", "text": "安全距离", "style": "highlight"},
+          {"text": "。"}
+        ],
+        "annotations": [
+          {
+            "id": "circle_no_emotion",
+            "type": "circle",
+            "targetId": "no_emotion",
+            "asset": "circle_red_01",
+            "delay": 4.2,
+            "duration": 1,
+            "scale": 1.2
+          },
+          {
+            "id": "underline_getting_close",
+            "type": "underline",
+            "targetId": "getting_close",
+            "asset": "underline_red_01",
+            "delay": 6.0,
+            "duration": 0.8,
+            "scale": 1.05
+          }
+        ],
+        "commentary": {
+          "title": "撤退不是冷漠，是先保命",
+          "text": "很多回避并不是不想亲密，而是身体先把亲密识别成风险。表面上像在后退，底层却是在避免再次受伤。"
+        }
+      },
+      {
+        "id": "quote_02",
+        "title": "第二段书摘",
+        "sourceLabel": "《回避型人格自救手册》",
+        "text": "真正的改变，不是逼自己立刻热情，而是先学会在不逃跑的情况下，停留在关系里。",
+        "segments": [
+          {"text": "真正的改变，不是逼自己立刻"},
+          {"id": "warm_fast", "text": "热情", "style": "highlight_circle"},
+          {"text": "，而是先学会在"},
+          {"id": "stay_without_escape", "text": "不逃跑", "style": "highlight_underline"},
+          {"text": "的情况下，"},
+          {"id": "stay_in_relationship", "text": "停留在关系里", "style": "highlight"},
+          {"text": "。"}
+        ],
+        "annotations": [
+          {
+            "id": "circle_warm_fast",
+            "type": "circle",
+            "targetId": "warm_fast",
+            "asset": "circle_red_01",
+            "delay": 4.8,
+            "duration": 1,
+            "scale": 1.15
+          },
+          {
+            "id": "underline_stay_without_escape",
+            "type": "underline",
+            "targetId": "stay_without_escape",
+            "asset": "underline_red_01",
+            "delay": 6.4,
+            "duration": 0.8,
+            "scale": 1.08
+          }
+        ],
+        "commentary": {
+          "title": "改变的第一步，是别再自动消失",
+          "text": "成熟的亲密不是一下子变外向，而是当你想躲的时候，仍能多停十秒，多说一句真实的话，让关系有机会继续。"
+        }
+      }
+    ],
+    "summary": {
+      "title": "回避不是无感，是防御太快",
+      "note": "先识别撤退，再练习停留。只要不再每次都自动消失，关系就会开始出现新的可能。"
+    },
+    "ending": {
+      "title": "一句话，击中一个问题",
+      "subtitle": "《回避型人格自救手册》读书笔记",
+      "ctaSegments": [
+        {"text": "关注我，一起把"},
+        {"id": "clear_life", "text": "生活讲清楚", "style": "highlight_underline"}
+      ],
+      "annotations": [
+        {
+          "id": "underline_clear_life",
+          "type": "underline",
+          "targetId": "clear_life",
+          "asset": "underline_red_01",
+          "delay": 1.2,
+          "duration": 0.8,
+          "scale": 1.05
+        }
+      ]
+    }
+  },
+  "renderRules": {
+    "sceneOrder": [
+      "hook",
+      "quote_01",
+      "commentary_01",
+      "quote_02",
+      "commentary_02",
+      "summary",
+      "ending"
+    ],
+    "lockedDurations": {
+      "hook": 5,
+      "quote_01": 15,
+      "commentary_01": 18,
+      "quote_02": 15,
+      "commentary_02": 18,
+      "summary": 10,
+      "ending": 5
+    },
+    "totalDuration": 86,
+    "quoteMaxLines": 6,
+    "commentaryMaxLines": 7,
+    "autoSplitLongText": true,
+    "overflowBehavior": "shrink_then_warn",
+    "fixedDecorationPolicy": {
+      "arrow": "fixed_only",
+      "burst": "fixed_optional",
+      "scribble": "fixed_low_opacity",
+      "bubble": "disabled",
+      "mark": "disabled"
+    }
+  }
+}

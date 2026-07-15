@@ -1,0 +1,107 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-cn-short",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 3,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "你以为那是事实",
+      "subtitle": "其实它常常只是习惯",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "anchor": "title",
+          "slot": "title_top_arrow",
+          "delay": 0.9,
+          "duration": 0.8,
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 5,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "很多时候，我们把" },
+          { "id": "preference", "text": "偏好", "style": "highlight" },
+          { "text": "误当成了" },
+          { "id": "fact", "text": "事实", "style": "highlight" },
+          { "text": "。" }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_fact",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "fact",
+          "delay": 1.8,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_preference",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "preference",
+          "delay": 2.4,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.2
+        }
+      ]
+    },
+    {
+      "id": "scene_03_ending",
+      "duration": 2.5,
+      "layout": "ending",
+      "background": "paper",
+      "title": "先看见，再判断",
+      "subtitle": "短中文链路验证",
+      "ctaSegments": [
+        { "text": "一起练习把" },
+        { "id": "life_clear", "text": "生活讲清楚", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "life_clear",
+          "delay": 0.9,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        }
+      ]
+    }
+  ]
+}

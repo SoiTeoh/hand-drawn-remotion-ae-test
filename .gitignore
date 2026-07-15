@@ -1,0 +1,15 @@
+node_modules/
+renders/
+tmp/
+
+src/generated/video-data.ts
+src/generated/handdrawn-assets.ts
+
+.codex/
+.agents/
+
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

@@ -1,0 +1,153 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.0.0",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "backgroundDefault": "chalkboard"
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "titleColor": "#FFFFFF",
+    "textColor": "#222222",
+    "chalkColor": "#FFFFFF",
+    "redPenColor": "#E53935",
+    "highlightColor": "#FFE66D",
+    "paperColor": "#F8F3E8",
+    "chalkboardColor": "#151515",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "assets": {
+    "fonts": {
+      "handwriting": "/assets/fonts/handwriting.ttf"
+    },
+    "textures": {
+      "chalkboard": "/assets/textures/chalkboard.png",
+      "paper": "/assets/textures/paper.png"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 4,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "人很难认清自己",
+      "subtitle": "但反应会暴露我们",
+      "animation": {
+        "titleIn": "word_pop",
+        "subtitleIn": "fade_up",
+        "camera": "slow_zoom_in"
+      },
+      "annotations": [
+        {
+          "id": "arrow_01",
+          "type": "arrow",
+          "color": "chalk",
+          "position": "top_left",
+          "delay": 1.2,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 8,
+      "layout": "quote_with_highlight",
+      "background": "paper",
+      "quote": "我们可能认为这些偏好是事实，但它们其实只是习惯而已。",
+      "quoteLines": [
+        "我们可能认为这些偏好是事实，",
+        "但它们其实只是习惯而已。"
+      ],
+      "highlight": [
+        "偏好",
+        "事实",
+        "习惯"
+      ],
+      "animation": {
+        "quoteIn": "line_fade_in",
+        "highlightIn": "marker_sweep",
+        "camera": "slow_zoom_in"
+      },
+      "annotations": [
+        {
+          "id": "underline_01",
+          "type": "underline",
+          "color": "red_pen",
+          "targetText": "事实",
+          "delay": 3.0,
+          "duration": 0.8
+        },
+        {
+          "id": "circle_01",
+          "type": "circle",
+          "color": "red_pen",
+          "targetText": "习惯",
+          "delay": 4.2,
+          "duration": 1.0
+        },
+        {
+          "id": "note_01",
+          "type": "note",
+          "color": "red_pen",
+          "text": "重点：不是事实，是习惯",
+          "position": "bottom_right",
+          "delay": 5.2,
+          "duration": 1.0
+        }
+      ]
+    },
+    {
+      "id": "scene_03_summary",
+      "duration": 6,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "其实，它只是习惯。",
+      "note": "看见反应，才有机会改变反应。",
+      "animation": {
+        "titleIn": "word_pop",
+        "noteIn": "handwritten_fade",
+        "camera": "slow_zoom_in"
+      },
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "color": "chalk",
+          "text": "记住这句",
+          "position": "top_right",
+          "delay": 1.4,
+          "duration": 0.8
+        }
+      ]
+    },
+    {
+      "id": "scene_04_ending",
+      "duration": 3,
+      "layout": "ending",
+      "background": "paper",
+      "title": "一句话，击中一个问题",
+      "subtitle": "《回避型人格自救手册》读书笔记",
+      "cta": "关注我，一起把生活讲清楚",
+      "animation": {
+        "titleIn": "fade_up",
+        "subtitleIn": "fade_up",
+        "ctaIn": "fade_up"
+      },
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "color": "red_pen",
+          "targetText": "生活讲清楚",
+          "delay": 1.8,
+          "duration": 0.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "template": "handdrawn_book_video",
+  "version": "1.1.0-test-cn-long",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "chalk_and_paper",
+    "fontFamily": "handwriting",
+    "enableGrain": true,
+    "enableJitter": true
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "duration": 4,
+      "layout": "center_title",
+      "background": "chalkboard",
+      "title": "回避型人格最难的",
+      "subtitle": "不是理解道理，而是看清自己",
+      "annotations": [
+        {
+          "id": "arrow_hook",
+          "type": "arrow",
+          "asset": "arrow_chalk_01",
+          "anchor": "title",
+          "slot": "title_top_arrow",
+          "delay": 1.0,
+          "duration": 0.8,
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "scene_02_quote",
+      "duration": 7,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "你以为自己是在保护" },
+          { "id": "self", "text": "自己", "style": "highlight" },
+          { "text": "，其实常常是在保护旧的" },
+          { "id": "habit", "text": "习惯", "style": "highlight" },
+          { "text": "。" }
+        ],
+        [
+          { "text": "而这些习惯，会伪装成很像" },
+          { "id": "truth", "text": "事实", "style": "highlight" },
+          { "text": "的解释。" }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_habit",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "habit",
+          "delay": 2.1,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        },
+        {
+          "id": "circle_truth",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "truth",
+          "delay": 3.4,
+          "duration": 0.9,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.28
+        }
+      ]
+    },
+    {
+      "id": "scene_03_quote",
+      "duration": 7.5,
+      "layout": "quote_with_segments",
+      "background": "paper",
+      "quoteLines": [
+        [
+          { "text": "如果你总在关系里后退，真正需要被看见的不是" },
+          { "id": "retreat", "text": "后退", "style": "highlight" },
+          { "text": "，而是后退之前的" },
+          { "id": "fear", "text": "恐惧", "style": "highlight" },
+          { "text": "。" }
+        ],
+        [
+          { "text": "看见恐惧，才会慢慢长出新的" },
+          { "id": "choice", "text": "选择", "style": "highlight" },
+          { "text": "。" }
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "underline_fear",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "fear",
+          "delay": 2.4,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.08
+        },
+        {
+          "id": "circle_choice",
+          "type": "circle",
+          "asset": "circle_red_01",
+          "targetId": "choice",
+          "delay": 4.2,
+          "duration": 0.9,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.24
+        },
+        {
+          "id": "bubble_quote",
+          "type": "bubble",
+          "asset": "bubble_chalk_01",
+          "text": "重点在恐惧前一秒",
+          "targetId": "fear",
+          "attach": "right",
+          "color": "black",
+          "delay": 4.8,
+          "duration": 0.8,
+          "scale": 0.94
+        }
+      ]
+    },
+    {
+      "id": "scene_04_summary",
+      "duration": 6,
+      "layout": "handwritten_summary",
+      "background": "chalkboard",
+      "title": "先看见，再决定",
+      "note": "《回避型人格自救手册》的价值，\n不在于替你下结论，\n而在于帮你识别那些伪装成事实的旧反应。",
+      "annotations": [
+        {
+          "id": "burst_01",
+          "type": "burst",
+          "asset": "burst_chalk_01",
+          "text": "核心提醒",
+          "slot": "summary_title_right_burst",
+          "delay": 1.2,
+          "duration": 0.8,
+          "scale": 0.92
+        },
+        {
+          "id": "scribble_01",
+          "type": "scribble",
+          "asset": "scribble_chalk_01",
+          "slot": "summary_bottom_scribble",
+          "delay": 1.9,
+          "duration": 0.8,
+          "scale": 1.08
+        }
+      ]
+    },
+    {
+      "id": "scene_05_ending",
+      "duration": 3.5,
+      "layout": "ending",
+      "background": "paper",
+      "title": "真正的安全感",
+      "subtitle": "来自更清楚地理解自己",
+      "ctaSegments": [
+        { "text": "如果你也在练习，欢迎一起把" },
+        { "id": "clear_life", "text": "生活讲清楚", "style": "highlight" }
+      ],
+      "annotations": [
+        {
+          "id": "underline_ending",
+          "type": "underline",
+          "asset": "underline_red_01",
+          "targetId": "clear_life",
+          "delay": 1.0,
+          "duration": 0.8,
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "scale": 1.1
+        }
+      ]
+    }
+  ]
+}

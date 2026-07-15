@@ -1,0 +1,269 @@
+{
+	"template": "handdrawn_book_video",
+	"version": "1.4.0",
+	"styleMode": "locked_production",
+	"video": {
+		"width": 1080,
+		"height": 1920,
+		"fps": 30,
+		"duration": 86,
+		"debug": false
+	},
+	"book": {
+		"name": "我身上有个不可战胜的夏天",
+		"chapter": "杰迷拉的风",
+		"series": "一句话，击中一个问题"
+	},
+	"timing": {
+		"hook": 5,
+		"quote": 15,
+		"commentary": 18,
+		"summary": 10,
+		"ending": 5
+	},
+	"content": {
+		"hook": {
+			"title": "青春时我们是怎样面对死亡的？",
+			"subtitle": "聊聊青春与死亡的对峙，以及生命尽头的回归"
+		},
+		"quotes": [{
+				"id": "quote_01",
+				"text": "年轻人直面世界。他尚未有时间打磨关于死亡或虚无的念头—尽管他已咀嚼过其中的恐怖。这大概就是青春：与死亡的艰难对峙，是热爱阳光的动物那生理性的恐惧。",
+				"segments": [{
+						"text": "年轻人直面世界。他尚未有时间打磨关于死亡或虚无的念头—尽管他已咀嚼过其中的恐怖。这大概就是"
+					},
+					{
+						"id": "youth_q1",
+						"style": "highlight_circle",
+						"text": "青春"
+					},
+					{
+						"text": "："
+					},
+					{
+						"id": "confrontation_death_q1",
+						"style": "highlight_underline",
+						"text": "与死亡的艰难对峙"
+					},
+					{
+						"text": "，是热爱阳光的动物那"
+					},
+					{
+						"id": "physiological_fear_q1",
+						"style": "highlight_underline",
+						"text": "生理性的恐惧"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "circle_red_01",
+						"delay": 4.2,
+						"duration": 1,
+						"id": "circle_youth_q1",
+						"scale": 1.25,
+						"targetId": "youth_q1",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "underline_confrontation_q1",
+						"targetId": "confrontation_death_q1",
+						"type": "underline"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 8.5,
+						"duration": 1,
+						"id": "underline_fear_q1",
+						"targetId": "physiological_fear_q1",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "青春：本能直面死亡恐惧",
+					"text": "年轻人还没来得及想透死亡或虚无，但已感受到其中的恐怖。青春就是本能地直面死亡带来的恐惧。",
+					"keyPoint": "青春本能直面死亡的恐惧"
+				},
+				"keyPoint": "青春是与死亡的艰难对峙，生理性的恐惧"
+			},
+			{
+				"id": "quote_02",
+				"text": "我确信：当值得称为人者走到生命尽头，必将重历这种对峙，否认他们曾有过的那些念头，重获那种天真与真实…他们重拾青春，却是通过拥抱死亡。",
+				"segments": [{
+						"text": "我确信：当值得称为人者走到生命尽头，必将重历这种对峙，否认他们曾有过的那些念头，"
+					},
+					{
+						"id": "regain_inno_truth_q2",
+						"style": "highlight_underline",
+						"text": "重获那种天真与真实"
+					},
+					{
+						"text": "…他们"
+					},
+					{
+						"id": "regain_youth_q2",
+						"style": "highlight_circle",
+						"text": "重拾青春"
+					},
+					{
+						"text": "，却是通过"
+					},
+					{
+						"id": "embrace_death_q2",
+						"style": "highlight_underline",
+						"text": "拥抱死亡"
+					},
+					{
+						"text": "。"
+					}
+				],
+				"annotations": [{
+						"asset": "underline_red_01",
+						"delay": 4,
+						"duration": 1,
+						"id": "underline_inno_truth_q2",
+						"targetId": "regain_inno_truth_q2",
+						"type": "underline"
+					},
+					{
+						"asset": "circle_red_01",
+						"delay": 5.8,
+						"duration": 1,
+						"id": "circle_regain_youth_q2",
+						"scale": 1.25,
+						"targetId": "regain_youth_q2",
+						"type": "circle"
+					},
+					{
+						"asset": "underline_red_02",
+						"delay": 7.5,
+						"duration": 1,
+						"id": "underline_embrace_death_q2",
+						"targetId": "embrace_death_q2",
+						"type": "underline"
+					}
+				],
+				"commentary": {
+					"title": "生命尽头：重拾青春拥抱死亡",
+					"text": "真正活过的人到生命尽头时，会重新面对死亡，放下杂念，找回天真真实——通过拥抱死亡重拾青春状态。",
+					"keyPoint": "生命尽头回归青春的真实"
+				},
+				"keyPoint": "重拾青春，却是通过拥抱死亡"
+			}
+		],
+		"summary": {
+			"title": "青春与死亡的两次相遇",
+			"points": [
+				"青春是未经修饰地、本能直面死亡的恐惧",
+				"生命尽头，通过拥抱死亡重拾青春的真实",
+				"两次对峙，展现生命不同阶段的真实状态"
+			],
+			"note": "青春与死亡的对话，贯穿生命的始终"
+		},
+		"ending": {
+			"label": "读到这里",
+			"title": "青春与死亡，生命的两次对话",
+			"bodyShort": "青春时害怕死亡是本能，生命尽头拥抱死亡是智慧。这是生命最真实的瞬间。",
+			"cta": "收藏这本书，思考生命的本质"
+		}
+	},
+	"narration": {
+		"enabled": true,
+		"mode": "scene_locked",
+		"voice": "coze_tts",
+		"speakingRate": "medium",
+		"segments": [{
+				"id": "nar_hook",
+				"sceneId": "hook",
+				"start": 0,
+				"duration": 5,
+				"text": "青春时我们怎样面对死亡？",
+				"audioUrl": "https://lf3-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_7211a5dd-c8ea-4956-a15a-f63af84df0ff.mp3?lk3s=da27ec82&x-expires=1784281965&x-signature=%2Bzbt40XkHSIEeVy8CBQCJrUzfjk%3D",
+				"audioDuration": 2.856
+			},
+			{
+				"id": "nar_q1",
+				"sceneId": "quote_01",
+				"start": 5,
+				"duration": 15,
+				"text": "年轻人直面世界，尚未琢磨过死亡或虚无的念头，却已咀嚼过其中的恐怖。这就是青春：与死亡艰难对峙，是热爱阳光的本能恐惧。",
+				"audioUrl": "https://lf9-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_49833ae5-d32c-4e45-8f08-f1fbaa1f3282.mp3?lk3s=da27ec82&x-expires=1784281968&x-signature=supn6%2FV6tLaT9jVq1za9I0JYxjU%3D",
+				"audioDuration": 12.504
+			},
+			{
+				"id": "nar_c1",
+				"sceneId": "commentary_01",
+				"start": 20,
+				"duration": 18,
+				"text": "青春，就是本能直面死亡恐惧。年轻人还没把死亡或虚无想透，却已感受到其中的恐怖，只能本能地直面这份恐惧。",
+				"audioUrl": "https://lf6-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_e9d1e12b-3dc2-427e-ba7c-e4dfcc10beea.mp3?lk3s=da27ec82&x-expires=1784281970&x-signature=oiO5%2BHsUYNOR29NtbmIY8bxK2rU%3D",
+				"audioDuration": 10.656
+			},
+			{
+				"id": "nar_q2",
+				"sceneId": "quote_02",
+				"start": 38,
+				"duration": 15,
+				"text": "我确信，真正活过的人走到生命尽头，会重历与死亡的对峙，放下杂念，重获天真与真实，通过拥抱死亡重拾青春。",
+				"audioUrl": "https://lf6-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_28a3c1bb-ae64-434c-8c24-b0dc2dcb71b9.mp3?lk3s=da27ec82&x-expires=1784281973&x-signature=zjWwHb8691djkmwBkpC%2BRqValaI%3D",
+				"audioDuration": 11.04
+			},
+			{
+				"id": "nar_c2",
+				"sceneId": "commentary_02",
+				"start": 53,
+				"duration": 18,
+				"text": "生命尽头，重拾青春拥抱死亡。真正活过的人走到终点时，会重新面对死亡，放下杂念，找回天真真实，重拾青春状态。",
+				"audioUrl": "https://lf3-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_e4af6858-2e29-4c06-b2ab-c55cca491827.mp3?lk3s=da27ec82&x-expires=1784281977&x-signature=PTV9C%2Fczt6af20Q%2BL9HpQ8s18j8%3D",
+				"audioDuration": 11.76
+			},
+			{
+				"id": "nar_sum",
+				"sceneId": "summary",
+				"start": 71,
+				"duration": 10,
+				"text": "青春与死亡两次对峙，贯穿生命始终，尽显不同阶段的真实。",
+				"audioUrl": "https://lf26-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_5b3f3d0e-075e-4d24-8569-0f9bf2c0813d.mp3?lk3s=da27ec82&x-expires=1784281978&x-signature=shCTtkCJMTc9dN8lm%2Fg6uW7kIK8%3D",
+				"audioDuration": 6.12
+			},
+			{
+				"id": "nar_end",
+				"sceneId": "ending",
+				"start": 81,
+				"duration": 5,
+				"text": "收藏此书，思考生命本质。",
+				"audioUrl": "https://lf26-appstore-sign.oceancloudapi.com/ocean-cloud-tos/VolcanoUserVoice/speech_7426720361753903141_8d46b184-ccb4-4a8c-8a7c-e5a5b5544102.mp3?lk3s=da27ec82&x-expires=1784281979&x-signature=xehGRj%2F1vICKeoszU3OXJ9mkzA0%3D",
+				"audioDuration": 3.456
+			}
+		]
+	},
+	"renderRules": {
+		"sceneOrder": [
+			"hook",
+			"quote_01",
+			"commentary_01",
+			"quote_02",
+			"commentary_02",
+			"summary",
+			"ending"
+		],
+		"lockedDurations": {
+			"hook": 5,
+			"quote_01": 15,
+			"commentary_01": 18,
+			"quote_02": 15,
+			"commentary_02": 18,
+			"summary": 10,
+			"ending": 5
+		},
+		"totalDuration": 86,
+		"quoteMaxLines": 6,
+		"commentaryMaxLines": 7,
+		"autoSplitLongText": true,
+		"overflowBehavior": "shrink_then_warn"
+	}
+}
